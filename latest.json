@@ -1,26 +1,54 @@
 {
   "schema": "grandy.research.feed/1",
   "status": "published",
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:30:02-05:00",
-  "approvedAt": "2026-12-26T06:12:38-05:00",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T09:30:02-05:00",
+  "approvedAt": "2026-12-26T06:12:41-05:00",
   "approvedBy": "Albert Grandy III",
   "model": "claude-sonnet-5-5",
-  "headline": "Movement, Muscle and Everyday Support",
-  "summary": "Today's picks look at how the body responds to exercise and how daily activity and community services track with thinking and function in later life. All are small or observational studies, so they show links, not proof of cause.",
+  "headline": "Sleep, frailty and community in later life",
+  "summary": "Today's picks link a brain arousal center to sleep patterns, and a simple blood and pressure score to frailty across three countries. They also cover brief bouts of exercise, support services at home, and how aging blood vessel cells resist being cleared away.",
   "findings": [
     {
-      "id": "2026-12-23-01",
-      "title": "Klotho rises briefly after exercise, more with strength",
-      "plain": "Researchers tested 20 young and 19 older healthy adults who exercised to exhaustion on a fitness test. Blood levels of Klotho, a protein that declines with age, rose a median of 8.3% after 30 minutes and were back to baseline by 24 hours. A bigger rise went with higher maximal workload and grip strength, but not with VO2peak. The links weakened after accounting for sex, and the authors call the findings exploratory.",
-      "why": "It hints that muscle strength may shape how the body sends out helpful signals during movement.",
+      "id": "2026-12-24-01",
+      "title": "Brain arousal center, sleep and early Alzheimer's markers",
+      "plain": "In 55 older adults without cognitive problems, researchers combined 7T brain scans of the locus coeruleus, 10 days of wrist activity tracking and blood markers linked to Alzheimer's disease. When blood markers such as GFAP and several phosphorylated tau forms were higher, weaker locus coeruleus responses to emotional images went along with shorter sleep duration. This was a small observational study, so it cannot show which came first.",
+      "why": "It ties the brainstem's arousal system to sleep and daily rhythm at the earliest stage of Alzheimer's related change.",
       "evidence": "human_observational",
       "source": {
-        "name": "Stiebler et al. · Physiol Rep",
+        "name": "Patsyuk et al. · Alzheimers Res Ther",
         "year": "2026",
-        "doi": "10.14814/phy2.71261",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43229797/",
-        "pmid": "43229797"
+        "doi": "10.1186/s13195-026-02216-z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224505/",
+        "pmid": "43224505"
+      },
+      "pillars": [
+        "biological",
+        "mental"
+      ],
+      "where": {
+        "body": [
+          "sleep",
+          "rest"
+        ],
+        "brain": [
+          "brainstem",
+          "sleep"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-24-02",
+      "title": "A four marker score predicts frailty in three countries",
+      "plain": "The SHAC index combines systolic blood pressure, HDL cholesterol, A1c and C reactive protein. In adults aged 65 and older from the US, England and China, a higher score was linked to later frailty, with a pooled hazard ratio of 1.16. The link shrank after adjusting for baseline frailty, and the study is observational.",
+      "why": "It shows heart, blood sugar and inflammation signals tracking frailty across different populations, including one in China.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Cai et al. · BMC Geriatr",
+        "year": "2026",
+        "doi": "10.1186/s12877-026-08417-3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235066/",
+        "pmid": "43235066"
       },
       "pillars": [
         "biological",
@@ -28,9 +56,34 @@
       ],
       "where": {
         "body": [
+          "heart",
+          "metabolism",
+          "muscle"
+        ],
+        "brain": []
+      }
+    },
+    {
+      "id": "2026-12-24-03",
+      "title": "Short bursts of exercise for older adults with chronic illness",
+      "plain": "This narrative review looked at exercise snacking, which means bouts of up to 10 minutes of moderate to vigorous activity done 2 to 6 times a day. The evidence was strongest for blood sugar control in diabetes and for physical function in pre frail and frail older adults. Most of the studies were small and short, and the data for COPD and osteoarthritis were preliminary.",
+      "why": "It shows how movement can be broken into small pieces, which bears on muscle and motor system health when long sessions are hard.",
+      "evidence": "review",
+      "source": {
+        "name": "Li et al. · Front Public Health",
+        "year": "2026",
+        "doi": "10.3389/fpubh.2026.1950381",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43236360/",
+        "pmid": "43236360"
+      },
+      "pillars": [
+        "physical",
+        "biological"
+      ],
+      "where": {
+        "body": [
           "movement",
-          "muscle",
-          "metabolism"
+          "muscle"
         ],
         "brain": [
           "movement",
@@ -39,40 +92,10 @@
       }
     },
     {
-      "id": "2026-12-23-02",
-      "title": "More vigorous weekly activity tracks with better thinking scores",
-      "plain": "This short follow up study included 208 adults aged 60 and older in Inner Mongolia, including some with subjective memory decline. Those who reported more moderate to vigorous activity scored somewhat better on a cognitive test (0.15 points per 1000 MET minutes a week). The strongest links were with executive function and attention. Activity was self reported by questionnaire and the study was short, so cause and effect are not shown.",
-      "why": "It ties everyday movement to the planning and attention skills handled by the prefrontal cortex, in a non European group.",
-      "evidence": "human_observational",
-      "source": {
-        "name": "Wen et al. · Aging Clin Exp Res",
-        "year": "2026",
-        "doi": "10.1007/s40520-026-03525-x",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43228927/",
-        "pmid": "43228927"
-      },
-      "pillars": [
-        "physical",
-        "mental"
-      ],
-      "where": {
-        "body": [
-          "movement",
-          "sleep",
-          "muscle"
-        ],
-        "brain": [
-          "movement",
-          "prefrontal",
-          "sleep"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-23-03",
-      "title": "Community services and recovery from daily living limits",
-      "plain": "Using two waves of a Chinese national survey, researchers followed 1,227 adults aged 60 and older with diabetes. About 23.5% used home and community based services. Use of the services was not linked to new limits in daily activities, but it was linked to a higher chance of moving out of limits in both basic and complex daily tasks (risk ratio 1.45). The data are observational over two years, so other factors may play a part.",
-      "why": "It shows how outside support in a person's surroundings may relate to regaining independence with age.",
+      "id": "2026-12-24-04",
+      "title": "Community services and recovery of daily function in diabetes",
+      "plain": "Using Chinese national survey data on 1,227 adults aged 60 and older with diabetes, researchers followed people from 2018 to 2020. Use of home and community based services was not linked to sliding into limits in both daily and instrumental activities. It was linked to a higher chance of moving out of those combined limits, with a risk ratio of 1.45, mostly to a single limit rather than none. It is observational.",
+      "why": "It suggests that social and community support is tied to regaining function, which fits the connection node.",
       "evidence": "human_observational",
       "source": {
         "name": "Ying et al. · BMC Geriatr",
@@ -89,8 +112,7 @@
       "where": {
         "body": [
           "moai",
-          "resilience",
-          "metabolism"
+          "resilience"
         ],
         "brain": [
           "community"
@@ -98,33 +120,27 @@
       }
     },
     {
-      "id": "2026-12-23-04",
-      "title": "Activity and life satisfaction among wheelchair users",
-      "plain": "Eighty children and adults with spinal cord injury who use manual wheelchairs reported their physical activity, shoulder pain and life satisfaction. Before adjusting for age, activity was not linked to satisfaction or pain. After adjusting for age, more frequent, longer running and more intense activity went with higher life satisfaction. This was a small, cross sectional, self reported study, so it cannot show cause.",
-      "why": "It suggests that purpose and wellbeing through movement matter across the lifespan, including for people with disability.",
-      "evidence": "human_observational",
+      "id": "2026-12-24-05",
+      "title": "Aged blood vessel cells resist being cleared away",
+      "plain": "In lab cultures of human vein cells aged by repeated passages, senescent cells died less often under stress. Their dying cells kept more of the CD47 'don't eat me' signal and were cleared less well by human immune cells called macrophages. Protein profiling pointed to changes in lysosome, immune and TNF pathways. This was a cell culture study, not a study in people.",
+      "why": "It offers a cell level clue to how senescent cells linger in vessel walls and feed chronic inflammation.",
+      "evidence": "cell",
       "source": {
-        "name": "Hanks et al. · Top Spinal Cord Inj Rehabil",
+        "name": "Sarad et al. · Cell Commun Signal",
         "year": "2026",
-        "doi": "10.46292/sci26-00022",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43229920/",
-        "pmid": "43229920"
+        "doi": "10.1186/s12964-026-03275-3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43229192/",
+        "pmid": "43229192"
       },
       "pillars": [
-        "physical",
-        "mental"
+        "biological"
       ],
       "where": {
         "body": [
-          "movement",
-          "muscle",
+          "heart",
           "resilience"
         ],
-        "brain": [
-          "movement",
-          "purpose",
-          "motor"
-        ]
+        "brain": []
       }
     }
   ],
