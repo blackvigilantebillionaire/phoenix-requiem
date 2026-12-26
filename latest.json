@@ -1,26 +1,26 @@
 {
   "schema": "grandy.research.feed/1",
   "status": "published",
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T09:30:02-05:00",
-  "approvedAt": "2026-12-26T06:12:41-05:00",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T06:12:45-05:00",
+  "approvedAt": "2026-12-26T06:15:56-05:00",
   "approvedBy": "Albert Grandy III",
   "model": "claude-sonnet-5-5",
-  "headline": "Sleep, frailty and community in later life",
-  "summary": "Today's picks link a brain arousal center to sleep patterns, and a simple blood and pressure score to frailty across three countries. They also cover brief bouts of exercise, support services at home, and how aging blood vessel cells resist being cleared away.",
+  "headline": "Sleep timing, social ties, and frailty signals",
+  "summary": "Today's picks look at how daily habits and living situations track with health in later life, mostly in large Chinese and multinational aging cohorts. They cover late night internet use and sleep timing, living arrangements in mild cognitive impairment, and a blood marker score that tracks with frailty across three countries.",
   "findings": [
     {
-      "id": "2026-12-24-01",
-      "title": "Brain arousal center, sleep and early Alzheimer's markers",
-      "plain": "In 55 older adults without cognitive problems, researchers combined 7T brain scans of the locus coeruleus, 10 days of wrist activity tracking and blood markers linked to Alzheimer's disease. When blood markers such as GFAP and several phosphorylated tau forms were higher, weaker locus coeruleus responses to emotional images went along with shorter sleep duration. This was a small observational study, so it cannot show which came first.",
-      "why": "It ties the brainstem's arousal system to sleep and daily rhythm at the earliest stage of Alzheimer's related change.",
+      "id": "2026-12-25-01",
+      "title": "Heavy internet use shifts older adults' sleep later",
+      "plain": "Researchers followed 2,078 internet using adults aged 60 and older in China across five survey waves. Heavy use, over 30 hours a week, was linked to later sleep onset and longer afternoon naps, but not to a change in total daily sleep. The link to late sleep was stronger in people with poorer health trajectories. This is observational, so it cannot show that internet use caused the shift.",
+      "why": "It shows that when older adults sleep, not just how long, may be part of the daily rhythm that shapes healthy aging.",
       "evidence": "human_observational",
       "source": {
-        "name": "Patsyuk et al. · Alzheimers Res Ther",
+        "name": "Zhang et al. · Stress Health",
         "year": "2026",
-        "doi": "10.1186/s13195-026-02216-z",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43224505/",
-        "pmid": "43224505"
+        "doi": "10.1002/smi.70251",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237365/",
+        "pmid": "43237365"
       },
       "pillars": [
         "biological",
@@ -32,16 +32,44 @@
           "rest"
         ],
         "brain": [
-          "brainstem",
-          "sleep"
+          "sleep",
+          "hypothalamus"
         ]
       }
     },
     {
-      "id": "2026-12-24-02",
-      "title": "A four marker score predicts frailty in three countries",
-      "plain": "The SHAC index combines systolic blood pressure, HDL cholesterol, A1c and C reactive protein. In adults aged 65 and older from the US, England and China, a higher score was linked to later frailty, with a pooled hazard ratio of 1.16. The link shrank after adjusting for baseline frailty, and the study is observational.",
-      "why": "It shows heart, blood sugar and inflammation signals tracking frailty across different populations, including one in China.",
+      "id": "2026-12-25-02",
+      "title": "Living arrangements and outcomes in mild cognitive impairment",
+      "plain": "This study followed 1,678 older Chinese adults with mild cognitive impairment using national survey data from 2011 to 2018. It examined how living arrangements, which changed over time, related to death from any cause and to cognitive trajectories. The design is observational and living arrangements may reflect both support and care needs, so cause and effect are not settled.",
+      "why": "It adds evidence on how household and social support relate to the course of memory decline in a non European population.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Lin et al. · BMC Geriatr",
+        "year": "2026",
+        "doi": "10.1186/s12877-026-08271-3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235073/",
+        "pmid": "43235073"
+      },
+      "pillars": [
+        "mental",
+        "environmental"
+      ],
+      "where": {
+        "body": [
+          "moai",
+          "generations"
+        ],
+        "brain": [
+          "community",
+          "hippocampus"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-03",
+      "title": "A four marker blood score tracks frailty across three countries",
+      "plain": "The SHAC index combines systolic blood pressure, HDL cholesterol, A1c and C reactive protein. In adults aged 65 and older from the US, England and China, higher scores were linked to a greater chance of becoming frail. The pooled hazard ratio was 1.16, and the link weakened after adjusting for baseline frailty. It is observational and does not prove cause.",
+      "why": "It links metabolism, circulation and inflammation to the slide into frailty, and it includes a non Western cohort.",
       "evidence": "human_observational",
       "source": {
         "name": "Cai et al. · BMC Geriatr",
@@ -56,91 +84,42 @@
       ],
       "where": {
         "body": [
-          "heart",
           "metabolism",
-          "muscle"
-        ],
-        "brain": []
-      }
-    },
-    {
-      "id": "2026-12-24-03",
-      "title": "Short bursts of exercise for older adults with chronic illness",
-      "plain": "This narrative review looked at exercise snacking, which means bouts of up to 10 minutes of moderate to vigorous activity done 2 to 6 times a day. The evidence was strongest for blood sugar control in diabetes and for physical function in pre frail and frail older adults. Most of the studies were small and short, and the data for COPD and osteoarthritis were preliminary.",
-      "why": "It shows how movement can be broken into small pieces, which bears on muscle and motor system health when long sessions are hard.",
-      "evidence": "review",
-      "source": {
-        "name": "Li et al. · Front Public Health",
-        "year": "2026",
-        "doi": "10.3389/fpubh.2026.1950381",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43236360/",
-        "pmid": "43236360"
-      },
-      "pillars": [
-        "physical",
-        "biological"
-      ],
-      "where": {
-        "body": [
-          "movement",
+          "heart",
           "muscle"
         ],
         "brain": [
-          "movement",
-          "motor"
+          "movement"
         ]
       }
     },
     {
-      "id": "2026-12-24-04",
-      "title": "Community services and recovery of daily function in diabetes",
-      "plain": "Using Chinese national survey data on 1,227 adults aged 60 and older with diabetes, researchers followed people from 2018 to 2020. Use of home and community based services was not linked to sliding into limits in both daily and instrumental activities. It was linked to a higher chance of moving out of those combined limits, with a risk ratio of 1.45, mostly to a single limit rather than none. It is observational.",
-      "why": "It suggests that social and community support is tied to regaining function, which fits the connection node.",
+      "id": "2026-12-25-04",
+      "title": "Social and physical leisure patterns and later life health",
+      "plain": "Using the 2023 Chinese General Social Survey, researchers grouped 2,307 adults aged 60 and older into four leisure patterns, including a socially and physically active group (21.5%). They then compared depressive tendency, health limitation and self rated health across the groups. It is cross sectional survey data, so the direction of the link is unclear.",
+      "why": "It points to the mix of movement and connection in daily life as a pattern tied to mood and health in later life.",
       "evidence": "human_observational",
       "source": {
-        "name": "Ying et al. · BMC Geriatr",
+        "name": "Luo et al. · BMC Geriatr",
         "year": "2026",
-        "doi": "10.1186/s12877-026-08434-2",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43224218/",
-        "pmid": "43224218"
+        "doi": "10.1186/s12877-026-08344-3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43229035/",
+        "pmid": "43229035"
       },
       "pillars": [
-        "environmental",
+        "mental",
         "physical",
-        "financial"
+        "environmental"
       ],
       "where": {
         "body": [
           "moai",
-          "resilience"
+          "movement"
         ],
         "brain": [
-          "community"
+          "community",
+          "movement"
         ]
-      }
-    },
-    {
-      "id": "2026-12-24-05",
-      "title": "Aged blood vessel cells resist being cleared away",
-      "plain": "In lab cultures of human vein cells aged by repeated passages, senescent cells died less often under stress. Their dying cells kept more of the CD47 'don't eat me' signal and were cleared less well by human immune cells called macrophages. Protein profiling pointed to changes in lysosome, immune and TNF pathways. This was a cell culture study, not a study in people.",
-      "why": "It offers a cell level clue to how senescent cells linger in vessel walls and feed chronic inflammation.",
-      "evidence": "cell",
-      "source": {
-        "name": "Sarad et al. · Cell Commun Signal",
-        "year": "2026",
-        "doi": "10.1186/s12964-026-03275-3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43229192/",
-        "pmid": "43229192"
-      },
-      "pillars": [
-        "biological"
-      ],
-      "where": {
-        "body": [
-          "heart",
-          "resilience"
-        ],
-        "brain": []
       }
     }
   ],
