@@ -1,0 +1,129 @@
+{
+  "schema": "grandy.research.feed/1",
+  "status": "published",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T20:55:59-05:00",
+  "approvedAt": "2026-12-26T06:12:35-05:00",
+  "approvedBy": "Albert Grandy III",
+  "model": "claude-sonnet-5-5",
+  "headline": "Frailty, muscle and support in later life",
+  "summary": "Today's picks are observational studies from China, Argentina, Brazil and Portugal on muscle loss, frailty and daily function. They point to movement, place and community support as threads running through how people age.",
+  "findings": [
+    {
+      "id": "2026-12-22-01",
+      "title": "Muscle loss with obesity in Chinese adults",
+      "plain": "Researchers screened 1,807 adults aged 45 and older in Bengbu, China, and found 10.5% had sarcopenic obesity, meaning excess body fat together with possible low muscle. Older age, female sex, rural residence, lower education, long sitting time, depressive symptoms and several chronic conditions were linked to higher odds. This was a cross sectional survey that used a screening tool, so it shows associations, not cause.",
+      "why": "It links sitting time, place and mood to muscle health, lighting up the muscle and movement systems in the body.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Song et al. · Front Public Health",
+        "year": "2026",
+        "doi": "10.3389/fpubh.2026.2004777",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43213927/",
+        "pmid": "43213927"
+      },
+      "pillars": [
+        "physical",
+        "environmental"
+      ],
+      "where": {
+        "body": [
+          "muscle",
+          "movement",
+          "metabolism"
+        ],
+        "brain": [
+          "movement",
+          "motor"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-22-02",
+      "title": "Frailty runs higher behind bars in Argentina",
+      "plain": "In 146 adults aged 50 and older in the Greater La Plata area of Argentina, people who were incarcerated had higher frailty scores than community dwelling peers. Older age, female sex, incarceration and abdominal obesity were linked to more frailty risk, while better mobility and more education were linked to less. The sample was small and cross sectional, so cause cannot be shown.",
+      "why": "It shows how place and structural inequality can shape the pace of aging in a group rarely studied.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Quintero et al. · Rev Esp Sanid Penit",
+        "year": "2026",
+        "doi": "10.18176/resp.00129",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214614/",
+        "pmid": "43214614"
+      },
+      "pillars": [
+        "environmental",
+        "physical",
+        "biological"
+      ],
+      "where": {
+        "body": [
+          "movement",
+          "muscle",
+          "stress"
+        ],
+        "brain": [
+          "movement",
+          "prefrontal"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-22-03",
+      "title": "Community services and regaining daily function with diabetes",
+      "plain": "Using 2018 and 2020 data from the China Health and Retirement Longitudinal Study, researchers followed 1,227 adults aged 60 and older with diabetes. Home and community based services were not linked to sliding into combined daily living limitations. They were linked to a higher chance of moving out of those limitations (risk ratio 1.45), mainly to a single domain limitation rather than none. It is observational, so other factors may explain the pattern.",
+      "why": "It suggests that support around a person, not only biology, relates to whether function can improve with age.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Ying et al. · BMC Geriatr",
+        "year": "2026",
+        "doi": "10.1186/s12877-026-08434-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224218/",
+        "pmid": "43224218"
+      },
+      "pillars": [
+        "environmental",
+        "financial",
+        "physical"
+      ],
+      "where": {
+        "body": [
+          "moai",
+          "movement"
+        ],
+        "brain": [
+          "community"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-22-04",
+      "title": "Bite force and oral frailty in active older adults",
+      "plain": "Among 500 physically active community dwelling older adults in Brazil and Portugal, 48% had oral frailty. Those with oral frailty had weaker bite force (about 16.5 versus 21.1 kgf), and each 1 kgf gain in bite force went with 7% lower odds of oral frailty. The ability of bite force to tell the groups apart was modest, and the design was cross sectional.",
+      "why": "Chewing strength may be a simple window on whole body decline and on the muscles that support eating.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Ferreira et al. · BMC Oral Health",
+        "year": "2026",
+        "doi": "10.1186/s12903-026-09907-x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218425/",
+        "pmid": "43218425"
+      },
+      "pillars": [
+        "physical",
+        "biological"
+      ],
+      "where": {
+        "body": [
+          "muscle",
+          "gut",
+          "food"
+        ],
+        "brain": [
+          "motor"
+        ]
+      }
+    }
+  ],
+  "disclaimer": "For learning together. Not medical advice."
+}
