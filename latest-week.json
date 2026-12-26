@@ -1,0 +1,321 @@
+{
+  "schema": "grandy.research.week/1",
+  "status": "published",
+  "week": "2026-W52",
+  "generatedAt": "2026-12-26T06:16:37-05:00",
+  "approvedAt": "2026-12-26T06:18:09-05:00",
+  "approvedBy": "Albert Grandy III",
+  "model": "claude-opus-5-5",
+  "headline": "Frailty, sleep and recovery across many populations",
+  "summary": "This week's studies looked at frailty from several angles: a four marker blood score in the US, England and China, people in prison in Argentina, and bite force in active older adults in Brazil and Portugal. Movement kept appearing, from short bursts of exercise to a brief rise in the protein Klotho after hard effort, though most of the evidence was small, short or self reported. Sleep timing, community services and living arrangements showed how daily life and support relate to later life health, but nearly all of these studies were observational and cannot show cause.",
+  "themes": [
+    {
+      "title": "Frailty measured in many places and ways",
+      "text": "A score combining blood pressure, HDL cholesterol, A1c and C reactive protein was linked to later frailty in adults 65 and older in the US, England and China, with a pooled hazard ratio of 1.16 that weakened after adjusting for baseline frailty. In Argentina, incarcerated adults aged 50 and older had higher frailty scores than community dwelling peers. Studies in Brazil, Portugal and Bengbu, China linked weaker bite force to oral frailty and found sarcopenic obesity in 10.5% of adults screened.",
+      "title_short": "Frailty tracked across five countries",
+      "short": "A higher four marker blood score went with more later frailty, linked but not proven causal.",
+      "visual": {
+        "kind": "trend",
+        "direction": "up",
+        "x": "SHAC score",
+        "y": "Frailty risk",
+        "label": "Pooled HR 1.16"
+      },
+      "sources": [
+        {
+          "title": "A four marker score predicts frailty in three countries",
+          "name": "Cai et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08417-3",
+          "approved": true
+        },
+        {
+          "title": "A four marker blood score tracks frailty across three countries",
+          "name": "Cai et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08417-3",
+          "approved": true
+        },
+        {
+          "title": "Frailty runs higher behind bars in Argentina",
+          "name": "Quintero et al. · Rev Esp Sanid Penit",
+          "year": "2026",
+          "link": "https://doi.org/10.18176/resp.00129",
+          "approved": true
+        },
+        {
+          "title": "Bite force and oral frailty in active older adults",
+          "name": "Ferreira et al. · BMC Oral Health",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12903-026-09907-x",
+          "approved": true
+        },
+        {
+          "title": "Muscle loss with obesity in Chinese adults",
+          "name": "Song et al. · Front Public Health",
+          "year": "2026",
+          "link": "https://doi.org/10.3389/fpubh.2026.2004777",
+          "approved": true
+        }
+      ],
+      "nodes": {
+        "body": [
+          "heart",
+          "metabolism",
+          "muscle",
+          "movement",
+          "stress",
+          "gut",
+          "food"
+        ],
+        "brain": [
+          "movement",
+          "prefrontal",
+          "motor"
+        ],
+        "pillars": [
+          "biological",
+          "physical",
+          "environmental"
+        ]
+      }
+    },
+    {
+      "title": "Movement, thinking and wellbeing",
+      "text": "A narrative review of exercise snacking, bouts of up to 10 minutes done 2 to 6 times a day, found the strongest evidence for blood sugar control in diabetes and physical function in frail older adults, though most studies were small and short. In Inner Mongolia, more self reported moderate to vigorous activity went with somewhat better cognitive scores, mostly executive function and attention. Among 80 manual wheelchair users, more activity was linked to higher life satisfaction only after adjusting for age.",
+      "title_short": "More activity, somewhat sharper thinking",
+      "short": "Older adults reporting more vigorous activity scored somewhat better on thinking tests, strongest for attention.",
+      "visual": {
+        "kind": "trend",
+        "direction": "up",
+        "x": "Weekly vigorous activity",
+        "y": "Cognitive test score",
+        "label": "Executive function strongest"
+      },
+      "sources": [
+        {
+          "title": "Short bursts of exercise for older adults with chronic illness",
+          "name": "Li et al. · Front Public Health",
+          "year": "2026",
+          "link": "https://doi.org/10.3389/fpubh.2026.1950381",
+          "approved": true
+        },
+        {
+          "title": "More vigorous weekly activity tracks with better thinking scores",
+          "name": "Wen et al. · Aging Clin Exp Res",
+          "year": "2026",
+          "link": "https://doi.org/10.1007/s40520-026-03525-x",
+          "approved": true
+        },
+        {
+          "title": "Activity and life satisfaction among wheelchair users",
+          "name": "Hanks et al. · Top Spinal Cord Inj Rehabil",
+          "year": "2026",
+          "link": "https://doi.org/10.46292/sci26-00022",
+          "approved": true
+        },
+        {
+          "title": "Klotho rises briefly after exercise, more with strength",
+          "name": "Stiebler et al. · Physiol Rep",
+          "year": "2026",
+          "link": "https://doi.org/10.14814/phy2.71261",
+          "approved": true
+        }
+      ],
+      "nodes": {
+        "body": [
+          "movement",
+          "muscle",
+          "sleep",
+          "resilience",
+          "metabolism"
+        ],
+        "brain": [
+          "movement",
+          "motor",
+          "prefrontal",
+          "sleep",
+          "purpose"
+        ],
+        "pillars": [
+          "physical",
+          "biological",
+          "mental"
+        ]
+      }
+    },
+    {
+      "title": "Sleep timing and the aging brain",
+      "text": "In 2,078 older internet users in China, heavy use over 30 hours a week was linked to later sleep onset and longer afternoon naps, but not to total daily sleep. In 55 cognitively healthy older adults, weaker responses in the brain's arousal center went along with shorter sleep when Alzheimer's related blood markers were higher. Both studies were observational and the second was small.",
+      "title_short": "Heavy internet use shifts sleep later",
+      "short": "Heavy internet use was linked to later sleep and longer naps, but not less total sleep.",
+      "visual": {
+        "kind": "switch",
+        "trigger": "Heavy internet use",
+        "items": [
+          {
+            "name": "Later bedtime",
+            "dir": "up"
+          },
+          {
+            "name": "Afternoon naps",
+            "dir": "up"
+          },
+          {
+            "name": "Total sleep",
+            "dir": "none"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "Heavy internet use shifts older adults' sleep later",
+          "name": "Zhang et al. · Stress Health",
+          "year": "2026",
+          "link": "https://doi.org/10.1002/smi.70251",
+          "approved": true
+        },
+        {
+          "title": "Brain arousal center, sleep and early Alzheimer's markers",
+          "name": "Patsyuk et al. · Alzheimers Res Ther",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s13195-026-02216-z",
+          "approved": true
+        }
+      ],
+      "nodes": {
+        "body": [
+          "sleep",
+          "rest"
+        ],
+        "brain": [
+          "sleep",
+          "hypothalamus",
+          "brainstem"
+        ],
+        "pillars": [
+          "biological",
+          "mental"
+        ]
+      }
+    },
+    {
+      "title": "Community support and daily function",
+      "text": "Among 1,227 Chinese adults 60 and older with diabetes, home and community based services were not linked to sliding into daily living limits but were linked to a higher chance of moving out of them, with a risk ratio of 1.45. Other Chinese studies examined how living arrangements related to death and cognition in mild cognitive impairment, and how social and physical leisure patterns related to mood and self rated health. All were observational, so support may reflect need as well as help.",
+      "title_short": "Community services linked to regaining function",
+      "short": "Community services were linked to recovering daily function in diabetes, not to preventing decline.",
+      "visual": null,
+      "sources": [
+        {
+          "title": "Community services and recovery of daily function in diabetes",
+          "name": "Ying et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08434-2",
+          "approved": true
+        },
+        {
+          "title": "Community services and recovery from daily living limits",
+          "name": "Ying et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08434-2",
+          "approved": true
+        },
+        {
+          "title": "Community services and regaining daily function with diabetes",
+          "name": "Ying et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08434-2",
+          "approved": true
+        },
+        {
+          "title": "Living arrangements and outcomes in mild cognitive impairment",
+          "name": "Lin et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08271-3",
+          "approved": true
+        },
+        {
+          "title": "Social and physical leisure patterns and later life health",
+          "name": "Luo et al. · BMC Geriatr",
+          "year": "2026",
+          "link": "https://doi.org/10.1186/s12877-026-08344-3",
+          "approved": true
+        }
+      ],
+      "nodes": {
+        "body": [
+          "moai",
+          "resilience",
+          "metabolism",
+          "movement",
+          "generations"
+        ],
+        "brain": [
+          "community",
+          "hippocampus",
+          "movement"
+        ],
+        "pillars": [
+          "environmental",
+          "physical",
+          "financial",
+          "mental"
+        ]
+      }
+    }
+  ],
+  "standouts": [
+    {
+      "why": "Aged human vein cells kept more CD47 'don't eat me' signal and were cleared less well by macrophages, though only in cell culture.",
+      "title": "Aged blood vessel cells resist being cleared away",
+      "name": "Sarad et al. · Cell Commun Signal",
+      "year": "2026",
+      "link": "https://doi.org/10.1186/s12964-026-03275-3",
+      "approved": true
+    },
+    {
+      "why": "A rare look at frailty among incarcerated older adults in Argentina, a group seldom studied.",
+      "title": "Frailty runs higher behind bars in Argentina",
+      "name": "Quintero et al. · Rev Esp Sanid Penit",
+      "year": "2026",
+      "link": "https://doi.org/10.18176/resp.00129",
+      "approved": true
+    },
+    {
+      "why": "One blood based frailty score was tested in the US, England and China together.",
+      "title": "A four marker score predicts frailty in three countries",
+      "name": "Cai et al. · BMC Geriatr",
+      "year": "2026",
+      "link": "https://doi.org/10.1186/s12877-026-08417-3",
+      "approved": true
+    },
+    {
+      "why": "Klotho rose a median 8.3% after hard exercise and returned to baseline by 24 hours, tracking with strength rather than VO2peak.",
+      "title": "Klotho rises briefly after exercise, more with strength",
+      "name": "Stiebler et al. · Physiol Rep",
+      "year": "2026",
+      "link": "https://doi.org/10.14814/phy2.71261",
+      "approved": true
+    },
+    {
+      "why": "Heavy internet use shifted when older adults slept, not how much, especially in those with poorer health trajectories.",
+      "title": "Heavy internet use shifts older adults' sleep later",
+      "name": "Zhang et al. · Stress Health",
+      "year": "2026",
+      "link": "https://doi.org/10.1002/smi.70251",
+      "approved": true
+    }
+  ],
+  "watch": "Will the SHAC score hold up when tested in populations beyond the US, England and China, and does it add much once baseline frailty is known? Does the brief Klotho rise after exercise mean anything for aging over the long term?",
+  "social": [
+    "This week: a four marker blood score tracked with later frailty in the US, England and China. The link weakened once baseline frailty was counted.",
+    "Older adults in China who used the internet over 30 hours a week slept later and napped longer, but total sleep did not change. Observational only.",
+    "In lab cultures, aged blood vessel cells held on to a 'don't eat me' signal and were cleared less well by immune cells. A cell study, not people."
+  ],
+  "hook": "In a dish, aged vessel cells resisted being cleared away.",
+  "counts": {
+    "approved": 17,
+    "field": 14
+  },
+  "disclaimer": "For learning together. Not medical advice."
+}
