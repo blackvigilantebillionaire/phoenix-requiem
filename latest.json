@@ -1,63 +1,63 @@
 {
   "schema": "grandy.research.feed/1",
   "status": "published",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-26T06:12:45-05:00",
-  "approvedAt": "2026-12-26T06:15:56-05:00",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:30:02-05:00",
+  "approvedAt": "2026-12-28T12:05:05-05:00",
   "approvedBy": "Albert Grandy III",
   "model": "claude-sonnet-5-5",
-  "headline": "Sleep timing, social ties, and frailty signals",
-  "summary": "Today's picks look at how daily habits and living situations track with health in later life, mostly in large Chinese and multinational aging cohorts. They cover late night internet use and sleep timing, living arrangements in mild cognitive impairment, and a blood marker score that tracks with frailty across three countries.",
+  "headline": "Sleep, loneliness, and who gets studied",
+  "summary": "Poor sleep and inactivity stacked up with depressive symptoms in older adults, while daily loneliness did not track daily memory slips in a diverse Bronx group. Work from Chile and Malawi, plus a look at arsenic and diet, widens the lens beyond the usual study populations.",
   "findings": [
     {
-      "id": "2026-12-25-01",
-      "title": "Heavy internet use shifts older adults' sleep later",
-      "plain": "Researchers followed 2,078 internet using adults aged 60 and older in China across five survey waves. Heavy use, over 30 hours a week, was linked to later sleep onset and longer afternoon naps, but not to a change in total daily sleep. The link to late sleep was stronger in people with poorer health trajectories. This is observational, so it cannot show that internet use caused the shift.",
-      "why": "It shows that when older adults sleep, not just how long, may be part of the daily rhythm that shapes healthy aging.",
+      "id": "2026-12-28-01",
+      "title": "Poor sleep and inactivity together track with low mood",
+      "plain": "In 1599 hospital patients aged 60 and older with high blood pressure in China, both sleep disturbance and physical inactivity were independently linked to depressive symptoms, even after adjusting for other factors. Sleep disturbance showed the stronger link (odds ratio 3.5, compared with 2.3 for inactivity). The study looked at joint effects too. It was a cross sectional snapshot from one hospital, so it cannot show which came first.",
+      "why": "It ties two daily rhythms, sleep and movement, to mood in later life within one group of people.",
       "evidence": "human_observational",
       "source": {
-        "name": "Zhang et al. · Stress Health",
+        "name": "Wang et al. · Int J Geriatr Psychiatry",
         "year": "2026",
-        "doi": "10.1002/smi.70251",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43237365/",
-        "pmid": "43237365"
+        "doi": "10.1002/gps.70274",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244303/",
+        "pmid": "43244303"
       },
       "pillars": [
-        "biological",
+        "physical",
         "mental"
       ],
       "where": {
         "body": [
           "sleep",
-          "rest"
+          "movement",
+          "heart"
         ],
         "brain": [
           "sleep",
-          "hypothalamus"
+          "movement"
         ]
       }
     },
     {
-      "id": "2026-12-25-02",
-      "title": "Living arrangements and outcomes in mild cognitive impairment",
-      "plain": "This study followed 1,678 older Chinese adults with mild cognitive impairment using national survey data from 2011 to 2018. It examined how living arrangements, which changed over time, related to death from any cause and to cognitive trajectories. The design is observational and living arrangements may reflect both support and care needs, so cause and effect are not settled.",
-      "why": "It adds evidence on how household and social support relate to the course of memory decline in a non European population.",
+      "id": "2026-12-28-02",
+      "title": "Daily loneliness did not predict daily memory slips",
+      "plain": "Researchers followed 317 older adults from the Bronx (40% Black, 13% Hispanic, average age 77) for 14 days, asking about loneliness up to five times a day and memory lapses each evening. They found no same day link between loneliness and memory lapses, and loneliness did not predict next day lapses. Loneliness is still a known risk factor over longer spans, so this speaks only to day to day swings in self reported memory.",
+      "why": "It tests how connection and memory relate in daily life, in a group more diverse than most aging studies.",
       "evidence": "human_observational",
       "source": {
-        "name": "Lin et al. · BMC Geriatr",
+        "name": "Van Bogart et al. · Soc Sci Med",
         "year": "2026",
-        "doi": "10.1186/s12877-026-08271-3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43235073/",
-        "pmid": "43235073"
+        "doi": "10.1016/j.socscimed.2026.120173",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242851/",
+        "pmid": "43242851"
       },
       "pillars": [
-        "mental",
-        "environmental"
+        "mental"
       ],
       "where": {
         "body": [
           "moai",
-          "generations"
+          "stress"
         ],
         "brain": [
           "community",
@@ -66,60 +66,82 @@
       }
     },
     {
-      "id": "2026-12-25-03",
-      "title": "A four marker blood score tracks frailty across three countries",
-      "plain": "The SHAC index combines systolic blood pressure, HDL cholesterol, A1c and C reactive protein. In adults aged 65 and older from the US, England and China, higher scores were linked to a greater chance of becoming frail. The pooled hazard ratio was 1.16, and the link weakened after adjusting for baseline frailty. It is observational and does not prove cause.",
-      "why": "It links metabolism, circulation and inflammation to the slide into frailty, and it includes a non Western cohort.",
+      "id": "2026-12-28-03",
+      "title": "Brain wiring and blood markers in Chilean older adults",
+      "plain": "In 135 Chilean older adults with memory complaints but no dementia, higher blood levels of GFAP and phosphorylated tau 217 were inversely associated with the integrity of white matter, the brain's wiring. The team also adjusted for small vessel brain damage in a second analysis. It is a single cohort looking at one point in time, so it shows association only.",
+      "why": "It adds data from a Global South population, where brain aging biology is far less studied.",
       "evidence": "human_observational",
       "source": {
-        "name": "Cai et al. · BMC Geriatr",
+        "name": "Riquelme et al. · J Neurochem",
         "year": "2026",
-        "doi": "10.1186/s12877-026-08417-3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43235066/",
-        "pmid": "43235066"
+        "doi": "10.1111/jnc.70605",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244513/",
+        "pmid": "43244513"
       },
       "pillars": [
-        "biological",
-        "physical"
+        "biological"
       ],
       "where": {
         "body": [
-          "metabolism",
-          "heart",
-          "muscle"
+          "generations"
         ],
         "brain": [
-          "movement"
+          "hippocampus",
+          "prefrontal"
         ]
       }
     },
     {
-      "id": "2026-12-25-04",
-      "title": "Social and physical leisure patterns and later life health",
-      "plain": "Using the 2023 Chinese General Social Survey, researchers grouped 2,307 adults aged 60 and older into four leisure patterns, including a socially and physically active group (21.5%). They then compared depressive tendency, health limitation and self rated health across the groups. It is cross sectional survey data, so the direction of the link is unclear.",
-      "why": "It points to the mix of movement and connection in daily life as a pattern tied to mood and health in later life.",
+      "id": "2026-12-28-04",
+      "title": "Arsenic exposure, thinking skills and diet quality",
+      "plain": "Among 839 US adults aged 60 and older in a national survey, detectable urinary arsenous acid and monomethylarsonic acid were linked to poorer verbal fluency (odds ratio 1.50). Higher diet quality scores were linked to lower odds of cognitive impairment, and the team also examined the arsenic links within diet quality groups. Urine was measured once and the design is observational, so cause cannot be shown.",
+      "why": "It connects what is in the environment and on the plate to how the aging brain performs.",
       "evidence": "human_observational",
       "source": {
-        "name": "Luo et al. · BMC Geriatr",
+        "name": "Bao et al. · Neurotoxicology",
         "year": "2026",
-        "doi": "10.1186/s12877-026-08344-3",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43229035/",
-        "pmid": "43229035"
+        "doi": "10.1016/j.neuro.2026.103631",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243247/",
+        "pmid": "43243247"
       },
       "pillars": [
-        "mental",
-        "physical",
-        "environmental"
+        "environmental",
+        "biological"
       ],
       "where": {
         "body": [
-          "moai",
-          "movement"
+          "environmental",
+          "food"
         ],
         "brain": [
-          "community",
-          "movement"
+          "hippocampus",
+          "prefrontal"
         ]
+      }
+    },
+    {
+      "id": "2026-12-28-05",
+      "title": "Cell cleanup may go awry in malaria affected placentas",
+      "plain": "This systematic review found only three publications from two cohorts that measured autophagy, the cell's recycling process, in malaria exposed placentas. In a Malawian group of 38 first time mothers, placental malaria with inflammation was associated with a higher autophagy marker ratio and more autophagosome and lysosome spots. One paper also pointed to the mTOR growth signal upstream. The evidence base is small, so the picture is preliminary.",
+      "why": "It shows autophagy and mTOR at work in an African population and in a disease setting that is rarely studied for these cell switches.",
+      "evidence": "review",
+      "source": {
+        "name": "Jeyarajah et al. · Trop Biomed",
+        "year": "2026",
+        "doi": "10.47665/tb.43.4.010",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244596/",
+        "pmid": "43244596"
+      },
+      "pillars": [
+        "biological"
+      ],
+      "where": {
+        "body": [
+          "autophagy",
+          "mtor",
+          "generations"
+        ],
+        "brain": []
       }
     }
   ],
