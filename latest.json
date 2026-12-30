@@ -1,19 +1,99 @@
 {
   "schema": "grandy.research.feed/1",
   "status": "published",
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T09:30:02-05:00",
-  "approvedAt": "2026-12-28T12:05:05-05:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T09:30:02-05:00",
+  "approvedAt": "2026-12-29T19:05:07-05:00",
   "approvedBy": "Albert Grandy III",
   "model": "claude-sonnet-5-5",
-  "headline": "Sleep, loneliness, and who gets studied",
-  "summary": "Poor sleep and inactivity stacked up with depressive symptoms in older adults, while daily loneliness did not track daily memory slips in a diverse Bronx group. Work from Chile and Malawi, plus a look at arsenic and diet, widens the lens beyond the usual study populations.",
+  "headline": "Strength, sleep, partners and pollution shape aging",
+  "summary": "Today's picks span exercise trials in frail older adults, a large Japanese study of couples, and a review of environmental exposures that may speed biological aging. Two smaller studies look at sleep and inactivity in older adults with hypertension and at cell cleanup in placental malaria in Malawi.",
   "findings": [
     {
-      "id": "2026-12-28-01",
-      "title": "Poor sleep and inactivity together track with low mood",
-      "plain": "In 1599 hospital patients aged 60 and older with high blood pressure in China, both sleep disturbance and physical inactivity were independently linked to depressive symptoms, even after adjusting for other factors. Sleep disturbance showed the stronger link (odds ratio 3.5, compared with 2.3 for inactivity). The study looked at joint effects too. It was a cross sectional snapshot from one hospital, so it cannot show which came first.",
-      "why": "It ties two daily rhythms, sleep and movement, to mood in later life within one group of people.",
+      "id": "2026-12-29-01",
+      "title": "Which exercise types help frail older adults most",
+      "plain": "A network meta analysis pooled 97 randomised trials with 9,665 older adults who were frail, pre frail or had sarcopenia. Grip strength was higher after resistance training (3.45 kg), multicomponent training (2.67 kg) and mind body exercise (2.41 kg) than in control groups. These gains were below the 5 kg threshold considered clinically important, confidence ranged from very low to low, and about half of the results had a high risk of bias.",
+      "why": "It shows that several kinds of movement are linked to better strength in later life, while the evidence is still modest in quality.",
+      "evidence": "review",
+      "source": {
+        "name": "Tian et al. · Front Public Health",
+        "year": "2026",
+        "doi": "10.3389/fpubh.2026.2026676",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249855/",
+        "pmid": "43249855"
+      },
+      "pillars": [
+        "physical"
+      ],
+      "where": {
+        "body": [
+          "muscle",
+          "movement"
+        ],
+        "brain": [
+          "movement",
+          "motor"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-02",
+      "title": "Couples who share more activities report better health",
+      "plain": "Researchers followed 18,632 married Japanese adults born 1946 to 1955 across a 17 wave survey from 2005 to 2021. Couples who shared a wider range of activities had lower odds of poor self rated health and psychological distress five years later, and higher odds of social participation and staying married. Longer shared hours were generally favorable but showed diminishing returns past a moderate amount. The design is observational, so it cannot prove cause.",
+      "why": "It points to the breadth of shared activity, not only time together, as a feature of connection that tracks with health.",
+      "evidence": "human_observational",
+      "source": {
+        "name": "Ashida et al. · Front Public Health",
+        "year": "2026",
+        "doi": "10.3389/fpubh.2026.2050726",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43247548/",
+        "pmid": "43247548"
+      },
+      "pillars": [
+        "mental",
+        "environmental"
+      ],
+      "where": {
+        "body": [
+          "moai",
+          "stress"
+        ],
+        "brain": [
+          "community"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-29-03",
+      "title": "Pollution and the exposome may push biological aging",
+      "plain": "This review describes how the exposome, which includes chemicals, PM2.5 air pollution, light and noise, is linked to many age related diseases such as cardiometabolic disease. It reports that pollutants may promote cellular senescence and chronic inflammation, called inflammaging. High exposure to some pollutants is associated with higher biological age on aging clocks in humans. Most of the 350,000 registered chemicals have not been studied for long term health effects.",
+      "why": "It frames the places where people live as a biological input to aging, not just a backdrop.",
+      "evidence": "review",
+      "source": {
+        "name": "Metallo et al. · Immunol Rev",
+        "year": "2027",
+        "doi": "10.1111/imr.70205",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43245360/",
+        "pmid": "43245360"
+      },
+      "pillars": [
+        "environmental",
+        "biological"
+      ],
+      "where": {
+        "body": [
+          "environmental",
+          "biological",
+          "heart"
+        ],
+        "brain": []
+      }
+    },
+    {
+      "id": "2026-12-29-04",
+      "title": "Poor sleep and inactivity both track with low mood",
+      "plain": "In 1,599 hospitalised adults aged 60 and over with hypertension in China, sleep disturbance (odds ratio 3.5) and physical inactivity (odds ratio 2.3) were each independently linked to depressive symptoms. The authors also tested whether the two combined had an added effect. The data are cross sectional from one hospital, so the direction of any link is unknown.",
+      "why": "It ties sleep and movement together as two daily rhythms that travel with mental health in older adults.",
       "evidence": "human_observational",
       "source": {
         "name": "Wang et al. · Int J Geriatr Psychiatry",
@@ -23,14 +103,14 @@
         "pmid": "43244303"
       },
       "pillars": [
-        "physical",
-        "mental"
+        "mental",
+        "physical"
       ],
       "where": {
         "body": [
           "sleep",
-          "movement",
-          "heart"
+          "rest",
+          "movement"
         ],
         "brain": [
           "sleep",
@@ -39,91 +119,10 @@
       }
     },
     {
-      "id": "2026-12-28-02",
-      "title": "Daily loneliness did not predict daily memory slips",
-      "plain": "Researchers followed 317 older adults from the Bronx (40% Black, 13% Hispanic, average age 77) for 14 days, asking about loneliness up to five times a day and memory lapses each evening. They found no same day link between loneliness and memory lapses, and loneliness did not predict next day lapses. Loneliness is still a known risk factor over longer spans, so this speaks only to day to day swings in self reported memory.",
-      "why": "It tests how connection and memory relate in daily life, in a group more diverse than most aging studies.",
-      "evidence": "human_observational",
-      "source": {
-        "name": "Van Bogart et al. · Soc Sci Med",
-        "year": "2026",
-        "doi": "10.1016/j.socscimed.2026.120173",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43242851/",
-        "pmid": "43242851"
-      },
-      "pillars": [
-        "mental"
-      ],
-      "where": {
-        "body": [
-          "moai",
-          "stress"
-        ],
-        "brain": [
-          "community",
-          "hippocampus"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-28-03",
-      "title": "Brain wiring and blood markers in Chilean older adults",
-      "plain": "In 135 Chilean older adults with memory complaints but no dementia, higher blood levels of GFAP and phosphorylated tau 217 were inversely associated with the integrity of white matter, the brain's wiring. The team also adjusted for small vessel brain damage in a second analysis. It is a single cohort looking at one point in time, so it shows association only.",
-      "why": "It adds data from a Global South population, where brain aging biology is far less studied.",
-      "evidence": "human_observational",
-      "source": {
-        "name": "Riquelme et al. · J Neurochem",
-        "year": "2026",
-        "doi": "10.1111/jnc.70605",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43244513/",
-        "pmid": "43244513"
-      },
-      "pillars": [
-        "biological"
-      ],
-      "where": {
-        "body": [
-          "generations"
-        ],
-        "brain": [
-          "hippocampus",
-          "prefrontal"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-28-04",
-      "title": "Arsenic exposure, thinking skills and diet quality",
-      "plain": "Among 839 US adults aged 60 and older in a national survey, detectable urinary arsenous acid and monomethylarsonic acid were linked to poorer verbal fluency (odds ratio 1.50). Higher diet quality scores were linked to lower odds of cognitive impairment, and the team also examined the arsenic links within diet quality groups. Urine was measured once and the design is observational, so cause cannot be shown.",
-      "why": "It connects what is in the environment and on the plate to how the aging brain performs.",
-      "evidence": "human_observational",
-      "source": {
-        "name": "Bao et al. · Neurotoxicology",
-        "year": "2026",
-        "doi": "10.1016/j.neuro.2026.103631",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43243247/",
-        "pmid": "43243247"
-      },
-      "pillars": [
-        "environmental",
-        "biological"
-      ],
-      "where": {
-        "body": [
-          "environmental",
-          "food"
-        ],
-        "brain": [
-          "hippocampus",
-          "prefrontal"
-        ]
-      }
-    },
-    {
-      "id": "2026-12-28-05",
-      "title": "Cell cleanup may go awry in malaria affected placentas",
-      "plain": "This systematic review found only three publications from two cohorts that measured autophagy, the cell's recycling process, in malaria exposed placentas. In a Malawian group of 38 first time mothers, placental malaria with inflammation was associated with a higher autophagy marker ratio and more autophagosome and lysosome spots. One paper also pointed to the mTOR growth signal upstream. The evidence base is small, so the picture is preliminary.",
-      "why": "It shows autophagy and mTOR at work in an African population and in a disease setting that is rarely studied for these cell switches.",
+      "id": "2026-12-29-05",
+      "title": "Cell cleanup signals shift in malaria affected placentas",
+      "plain": "A systematic review found only three publications from two cohorts on autophagy in placental malaria. In a Malawian cohort of 38 first time mothers, placental malaria with intervillositis went with a higher LC3 II to LC3 I ratio and more autophagosome and lysosome puncta, along with reduced Rab7. A related paper from the same cohort gave supporting evidence on mTOR. The evidence base is very small.",
+      "why": "It links the mTOR and autophagy switches to a health burden in an African population that is rarely represented in aging biology.",
       "evidence": "review",
       "source": {
         "name": "Jeyarajah et al. · Trop Biomed",
@@ -138,8 +137,7 @@
       "where": {
         "body": [
           "autophagy",
-          "mtor",
-          "generations"
+          "mtor"
         ],
         "brain": []
       }
